@@ -5,7 +5,7 @@
   "description": "A proxyee-down extension for baiduyun",
   "main": "index.js",
   "dependencies": {
-    "crypto-js": "^3.1.9-1",
+    "crypto-js": "^4.2.0",
     "proxyee-down-extension-sdk": "^1.0.9"
   },
   "devDependencies": {
